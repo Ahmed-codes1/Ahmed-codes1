@@ -5,7 +5,7 @@
 
 <!-- BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/ALAMEIN%20INTERNATIONAL%20UNIVERSITY-CS%20ENGINEERING-0a192f?style=for-the-badge&logo=academia&logoColor=00f5ff&labelColor=04070d" />
+  <img src="https://img.shields.io/badge/ALAMEIN%20INTERNATIONAL%20UNIVERSITY-CS%-0a192f?style=for-the-badge&logo=academia&logoColor=00f5ff&labelColor=04070d" />
   <img src="https://img.shields.io/badge/FLAGSHIP%20SYSTEM-J.A.R.V.I.S.%20GENESIS%20V4.1-00d4ff?style=for-the-badge&logo=python&logoColor=00f5ff&labelColor=04070d" />
   <img src="https://img.shields.io/badge/SCOUTER%20TELEMETRY-OVER%209%2C000%20BP-f59e0b?style=for-the-badge&logo=fireship&logoColor=f59e0b&labelColor=04070d" />
 </p>
