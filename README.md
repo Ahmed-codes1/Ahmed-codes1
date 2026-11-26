@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- NEON BLUE HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:04070d,50:0a192f,100:00d4ff&text=AHMED%20%7C%20SYSTEMS%20&%20AI%20ARCHITECT&fontColor=00f5ff&fontSize=38&fontAlignY=48&desc=Computer%20Science%20%40%20Alamein%20International%20University%20(AIU)%20%E2%80%A2%20Creator%20of%20J.A.R.V.I.S.%20GENESIS&descColor=93c5fd&descSize=15&descAlignY=72&stroke=00d4ff&strokeWidth=1" width="100%" alt="Ahmed Banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:04070d,50:0a192f,100:00d4ff&text=Ahmed-codes1&fontColor=00f5ff&fontSize=44&fontAlignY=48&desc=Computer%20Science%20%40%20Alamein%20International%20University%20(AIU)%20%E2%80%A2%20Creator%20of%20J.A.R.V.I.S.%20GENESIS&descColor=93c5fd&descSize=15&descAlignY=72&stroke=00d4ff&strokeWidth=1" width="100%" alt="Ahmed-codes1 Banner" />
 
 <!-- BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/ALAMEIN%20INTERNATIONAL%20UNIVERSITY-CS%-0a192f?style=for-the-badge&logo=academia&logoColor=00f5ff&labelColor=04070d" />
+  <img src="https://img.shields.io/badge/ALAMEIN%20INTERNATIONAL%20UNIVERSITY-COMPUTER%20SCIENCE-0a192f?style=for-the-badge&logo=academia&logoColor=00f5ff&labelColor=04070d" />
   <img src="https://img.shields.io/badge/FLAGSHIP%20SYSTEM-J.A.R.V.I.S.%20GENESIS%20V4.1-00d4ff?style=for-the-badge&logo=python&logoColor=00f5ff&labelColor=04070d" />
   <img src="https://img.shields.io/badge/SCOUTER%20TELEMETRY-OVER%209%2C000%20BP-f59e0b?style=for-the-badge&logo=fireship&logoColor=f59e0b&labelColor=04070d" />
 </p>
@@ -21,7 +21,7 @@ I'm **Ahmed**, a Computer Science student at **Alamein International University 
 - **⬡ Flagship Engineering:** Architecting **J.A.R.V.I.S. GENESIS V4.1** — a real-time, voice-driven desktop AI operating system and academic co-pilot built from scratch in Python & PyQt6.
 - **◈ Full-Stack & Offline-First Systems:** Building resilient **Point-of-Sale (POS) platforms**, web directories, and local-first databases that operate at full speed without internet dependency.
 - **▣ Hardware & Digital Logic:** Designing and simulating digital logic circuits, hardware state machines, and low-level OS telemetry hooks.
-- **◉ Fun Fact:** I relate way too many software architecture concepts to **Dragon Ball** — so I built an actual **Scouter Battle Power (`BP`)** engine into my AI assistant to gamify my engineering coursework.
+- **◉ Fun Fact:** I relate way too many software architecture concepts to **Dragon Ball** — so I built an actual **Scouter Battle Power (`BP`)** engine into my AI assistant to gamify my coursework.
 
 ---
 
@@ -32,7 +32,7 @@ I'm **Ahmed**, a Computer Science student at **Alamein International University 
 ```mermaid
 flowchart LR
     U(["🎙️ Voice / HUD / Telegram"]) --> R["⬡ Intent & Safety Router"]
-    R --> B1["☁️ Gemini 2.5 Flash<br/>(Reasoning & Screen Vision)"]
+    R --> B1["☁️ Gemini 3.5 Flash<br/>(Reasoning & Screen Vision)"]
     R --> B2["💻 Local Ollama Qwen 2.5<br/>(Offline AI & Coding)"]
     R --> B3["📚 ChromaDB + SQLite WAL<br/>(Course RAG & Memory)"]
     B1 & B2 & B3 --> E["⚡ OS Control • Browser Agent • 60 FPS Stark HUD • Scouter BP"]
@@ -40,7 +40,7 @@ flowchart LR
 
 | Core Pillar | What It Does |
 | :--- | :--- |
-| **⬡ Multi-Brain AI Router** | Combines **Gemini 2.5 Flash** (cloud reasoning & screen vision) with **local Ollama `Qwen 2.5`** (offline privacy & zero-latency failover) backed by thread-safe **SQLite WAL** memory. |
+| **⬡ Multi-Brain AI Router** | Combines **Gemini 3.5 Flash** (cloud reasoning & screen vision) with **local Ollama `Qwen 2.5`** (offline privacy & zero-latency failover) backed by thread-safe **SQLite WAL** memory. |
 | **◈ 60 FPS PyQt6 Stark HUD** | Custom-painted Neon Blue desktop interface featuring an audio-reactive **3D Arc Reactor**, live **CPU / RAM / GPU** gauges, and a floating glassmorphic focus timer. |
 | **◉ Voice & Wi-Fi Radar Shield** | Full-duplex voice pipeline (**Faster-Whisper STT** + **Edge-TTS**) paired with a **Wi-Fi CSI Acoustic Radar** that detects physical movement and auto-locks the PC against intruders. |
 | **▣ OS & Browser Autonomy** | Executes real desktop actions by voice or text: launches apps, drives headless Chrome (**Playwright**), manages Windows processes, and runs code inside an AST-validated sandbox. |
@@ -75,7 +75,7 @@ flowchart LR
 
 ### **AI, Computer Vision, Voice & Automation**
 <p>
-  <img src="https://img.shields.io/badge/Google%20Gemini%202.5-04070d?style=for-the-badge&logo=googlegemini&logoColor=00f5ff" />
+  <img src="https://img.shields.io/badge/Google%20Gemini%203.5-04070d?style=for-the-badge&logo=googlegemini&logoColor=00f5ff" />
   <img src="https://img.shields.io/badge/Ollama%20(Local%20LLMs)-04070d?style=for-the-badge&logo=ollama&logoColor=ffffff" />
   <img src="https://img.shields.io/badge/ChromaDB%20(Vector%20RAG)-04070d?style=for-the-badge&logo=databricks&logoColor=00d4ff" />
   <img src="https://img.shields.io/badge/OpenCV%20(Computer%20Vision)-04070d?style=for-the-badge&logo=opencv&logoColor=00f5ff" />
